@@ -1,0 +1,16 @@
+{
+  "US-05 (American Ale)":       { "minTemp":59, "maxTemp":72, "optimal":66, "cat":"ale",     "pf":1.0,  "att":0.77 },
+  "S-04 (English Ale)":         { "minTemp":59, "maxTemp":75, "optimal":67, "cat":"ale",     "pf":1.05, "att":0.75 },
+  "Nottingham (English Ale)":   { "minTemp":57, "maxTemp":70, "optimal":63, "cat":"ale",     "pf":0.95, "att":0.80 },
+  "WLP001 (California Ale)":    { "minTemp":60, "maxTemp":73, "optimal":66, "cat":"ale",     "pf":1.0,  "att":0.76 },
+  "WLP002 (English Ale)":       { "minTemp":62, "maxTemp":72, "optimal":67, "cat":"ale",     "pf":1.05, "att":0.66 },
+  "Belgian Wit (WB-06)":        { "minTemp":59, "maxTemp":72, "optimal":66, "cat":"ale",     "pf":1.1,  "att":0.86 },
+  "Belgian Abbey (WLP530)":     { "minTemp":66, "maxTemp":78, "optimal":72, "cat":"belgian", "pf":1.2,  "att":0.78 },
+  "Saison (WLP565)":            { "minTemp":68, "maxTemp":85, "optimal":78, "cat":"belgian", "pf":1.15, "att":0.85 },
+  "Hefeweizen (WLP300)":        { "minTemp":62, "maxTemp":75, "optimal":68, "cat":"ale",     "pf":1.05, "att":0.74 },
+  "W-34/70 (German Lager)":     { "minTemp":48, "maxTemp":58, "optimal":52, "cat":"lager",   "pf":0.7,  "att":0.83 },
+  "S-23 (European Lager)":      { "minTemp":48, "maxTemp":59, "optimal":53, "cat":"lager",   "pf":0.7,  "att":0.82 },
+  "WLP810 (San Fran Lager)":    { "minTemp":58, "maxTemp":65, "optimal":62, "cat":"hybrid",  "pf":0.85, "att":0.70 },
+  "Kveik (Voss)":               { "minTemp":72, "maxTemp":100,"optimal":90, "cat":"kveik",   "pf":1.4,  "att":0.80 },
+  "WLP644 (Brett Trois)":       { "minTemp":68, "maxTemp":85, "optimal":75, "cat":"wild",    "pf":0.9,  "att":0.85 }
+}

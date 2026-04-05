@@ -1,0 +1,7 @@
+{
+  "Still air (no fan)":       3.5,
+  "Gentle fan":               8.0,
+  "Chamber with fan":        14.0,
+  "Strong forced air":       22.0,
+  "Glycol jacket (liquid)":  80.0
+}

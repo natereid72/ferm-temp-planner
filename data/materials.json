@@ -1,0 +1,7 @@
+{
+  "HDPE Plastic":                     { "k": 0.49,  "defaultThickMm": 3.0  },
+  "PET Plastic":                      { "k": 0.24,  "defaultThickMm": 2.5  },
+  "Glass":                            { "k": 1.05,  "defaultThickMm": 4.0  },
+  "Stainless Steel":                  { "k": 16.0,  "defaultThickMm": 1.2  },
+  "Stainless (Insulated Jacket)":     { "k": 0.04,  "defaultThickMm": 25.0 }
+}
